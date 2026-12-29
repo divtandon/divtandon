@@ -1,4 +1,4 @@
-<img src="banner.gif" width="100%" alt="Pixel art of Tempe, Arizona at dusk, with A Mountain, city lights and a bridge reflected in the lake.">
+<img src="tempe.gif" width="100%" alt="Pixel art of Tempe, Arizona at dusk, with A Mountain, city lights and a bridge reflected in the lake.">
 
 ### Hi, I'm Divyanshu
 
