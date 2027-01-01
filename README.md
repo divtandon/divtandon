@@ -10,6 +10,19 @@ I'm looking for full-time roles in software engineering and AI/ML, starting afte
 - **Research:** Scientific computing for X-ray laser experiments at ASU and SLAC ([2025 co-authored paper](https://doi.org/10.1039/D5LC00063G))
 - **Award:** ASU eSeed Challenge grant for The Guardian, a security gateway for AI agents ([live demo](https://the-guardian-lmld.onrender.com))
 
+### Live demos
+
+- **[The Guardian](https://the-guardian-lmld.onrender.com)**: security gateway for AI agents that use MCP tools ([code](https://github.com/divtandon/The-Guardian))
+- **[ListRight](https://divtandon-listright.hf.space)**: turns a product photo into an eBay listing, and asks when it isn't sure ([code](https://github.com/divtandon/ListRight))
+- **[MissedBreak](https://missedbreak.vercel.app)**: breaks your Python code on purpose to show what your tests miss ([code](https://github.com/divtandon/MissedBreak))
+- **[Calibrate](https://calibrate-qztc.onrender.com)**: checks generated dbt models against real data before trusting them ([code](https://github.com/divtandon/Calibrate))
+- **[Fidelity](https://fidelity-quantization.vercel.app)**: tests whether a compressed AI model still performs like the original ([code](https://github.com/divtandon/Fidelity))
+- **[Marshal](https://marshal-agents.vercel.app)**: AI agents that wait for a person to approve risky actions (scripted demo) ([code](https://github.com/divtandon/Marshal))
+- **[CareerNest](https://divtandon.github.io/CareerNest/)**: job application tracker with a Chrome extension ([code](https://github.com/divtandon/CareerNest))
+- **[GradePilot](https://divtandon.github.io/GradePilot/)**: GPA forecasts that stay in your browser ([code](https://github.com/divtandon/GradePilot))
+
+The Guardian and Calibrate run on free servers and can take up to a minute to wake up.
+
 <img src="skills.svg" width="455" alt="Python, TypeScript, JavaScript, Java, C, C++, HTML, CSS, Bash, React, Next.js, Tailwind CSS, FastAPI, Flask, PostgreSQL, Redis, PyTorch, scikit-learn, OpenCV, Docker, GitHub Actions, Git, GitHub, GitLab, Linux, AWS, Google Cloud">
 
 <details>
